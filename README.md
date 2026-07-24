@@ -1,17 +1,76 @@
-# firebase_auth_app
+# Firebase Authentication App
 
-A new Flutter project.
+A Flutter mobile application that implements user authentication using Firebase Authentication.  
+The app allows users to create an account, log in, and manage their authentication session securely.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- User Registration (Sign Up)
+- User Login
+- Firebase Authentication Integration
+- Logout Functionality
+- Form Validation
+- Error Handling
+- Secure User Authentication Flow
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Firebase Authentication
+- Android Studio
+- Gradle
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/sakinazahra05/firebase_auth_app.git
+```
+
+### 2. Open Project Folder
+
+```bash
+cd firebase_auth_app
+```
+
+### 3. Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### 4. Firebase Configuration
+
+To run this project, add your Firebase configuration file:
+
+```
+android/app/google-services.json
+```
+
+Make sure Firebase Authentication is enabled from the Firebase Console.
+
+### 5. Run the Application
+
+```bash
+flutter run
+```
+
+## Project Structure
+
+```
+lib/
+ ├── main.dart
+ ├── screens/
+ ├── widgets/
+ └── services/
+```
+
+## Requirements
+
+- Flutter SDK 3.41.1
+- Dart SDK
+- Android Studio
+- Firebase Account
+
